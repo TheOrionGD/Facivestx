@@ -33,7 +33,7 @@ async function bootstrap() {
     if (req.originalUrl === '/' && (req.method === 'GET' || req.method === 'HEAD')) {
       res.status(200).json({
         status: 'ok',
-        service: 'FaceShield EdgeAI Backend',
+        service: 'Facivestx EdgeAI Backend',
         version: '1.0.0',
         timestamp: new Date().toISOString(),
       });
@@ -44,7 +44,7 @@ async function bootstrap() {
 
   const allowedOrigins = process.env.ALLOWED_ORIGINS
     ? process.env.ALLOWED_ORIGINS.split(',')
-    : ['https://face-shield-snowy.vercel.app', 'https://faceshield-edgeai.vercel.app'];
+    : ['https://face-shield-snowy.vercel.app', 'https://facivestx-edgeai.vercel.app'];
 
   app.enableCors({
     origin: allowedOrigins,
@@ -74,7 +74,7 @@ async function bootstrap() {
 
   // Swagger OpenAPI Configuration
   const config = new DocumentBuilder()
-    .setTitle('FaceShield API')
+    .setTitle('Facivestx API')
     .setDescription('The Biometric Workforce Intelligence Enterprise API')
     .setVersion('1.0')
     .addBearerAuth()

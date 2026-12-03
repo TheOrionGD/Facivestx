@@ -13,7 +13,7 @@ const cleanUrl = (url: string | undefined, defaultPath: string, fallback: string
 const BASE_URL = cleanUrl(
   import.meta.env.VITE_API_URL,
   '/api/v1',
-  'https://faceshield-edgeai-backend.onrender.com'
+  'https://facivestx-edgeai-backend.onrender.com'
 );
 
 async function request(url: string, method: string, data?: any, config?: any) {

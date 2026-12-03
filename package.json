@@ -1,5 +1,5 @@
 {
-  "name": "faceshield-edgeai",
+  "name": "facivestx",
   "author": "Arjun S N & Godfrey T R",
   "description": "Zero Network. Zero Fraud. Instant Identity. (NHAI Innovation Hackathon 7.0)",
   "type": "module",
@@ -15,4 +15,3 @@
     "typescript": "6.0.3"
   }
 }
- 

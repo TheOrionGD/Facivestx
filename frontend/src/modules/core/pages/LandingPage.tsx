@@ -230,7 +230,7 @@ export default function LandingPage() {
               transition={{ delay: 0.3 }}
               className="mt-8 text-3xl font-black tracking-[0.3em] text-white uppercase font-sans"
             >
-              {t('FaceShield EdgeAI')}
+              {t('Facivestx EdgeAI')}
             </motion.h1>
 
             <div className="w-[180px] h-[3px] bg-neutral-850/80 mt-6 rounded-full overflow-hidden relative border border-white/5">
@@ -278,7 +278,7 @@ export default function LandingPage() {
                   onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
                 >
                   <span className="text-xl md:text-2xl font-black tracking-[0.3em] text-transparent bg-clip-text bg-gradient-to-r from-white via-brand-200 to-white uppercase font-sans select-none transition-all duration-300 group-hover:scale-105 group-hover:from-brand-300 group-hover:to-brand-300">
-                    {t('FaceShield EdgeAI')}
+                    {t('Facivestx EdgeAI')}
                   </span>
                 </div>
 
@@ -412,7 +412,7 @@ export default function LandingPage() {
                   </h1>
 
                   <p className="text-lg md:text-xl text-text-muted leading-relaxed font-light max-w-2xl">
-                    {t('Unify your industrial workspace for NHAI. FaceShield EdgeAI bridges tactical offline-first operations, 3-Signal Passive Liveness, PPE compliance, and real-time geofencing into a zero-trust workforce OS.')}
+                    {t('Unify your industrial workspace for NHAI. Facivestx EdgeAI bridges tactical offline-first operations, 3-Signal Passive Liveness, PPE compliance, and real-time geofencing into a zero-trust workforce OS.')}
                   </p>
 
                   <div className="flex flex-col sm:flex-row gap-4 max-w-lg">
@@ -603,7 +603,7 @@ export default function LandingPage() {
                     {t('Unified Command & Control Architecture')}
                   </h3>
                   <p className="text-text-muted text-lg font-light leading-relaxed">
-                    {t('FaceShield EdgeAI orchestrates multi-tiered personnel layers across physical sites and virtual geofences. Our framework ensures absolute compliance even under zero-connectivity field scenarios.')}
+                    {t('Facivestx EdgeAI orchestrates multi-tiered personnel layers across physical sites and virtual geofences. Our framework ensures absolute compliance even under zero-connectivity field scenarios.')}
                   </p>
                 </div>
 
@@ -803,7 +803,7 @@ export default function LandingPage() {
                   </div>
 
                   <p className="text-text-muted text-lg font-light leading-relaxed">
-                    {t('Using local computer vision and deep learning models, FaceShield EdgeAI maps structural face vectors dynamically. It operates directly inside browser tabs or standalone kiosks using ONNX runtime without requiring cloud-dependent matching databases, guaranteeing immediate, private clearance speeds.')}
+                    {t('Using local computer vision and deep learning models, Facivestx EdgeAI maps structural face vectors dynamically. It operates directly inside browser tabs or standalone kiosks using ONNX runtime without requiring cloud-dependent matching databases, guaranteeing immediate, private clearance speeds.')}
                   </p>
 
                   <div className="grid grid-cols-2 gap-6">
@@ -833,7 +833,7 @@ export default function LandingPage() {
                     {t('Haversine Geofence Checking')}
                   </h3>
                   <p className="text-text-muted text-lg font-light leading-relaxed">
-                    {t('Define operational yards and site centers directly inside the dashboard. FaceShield EdgeAI tracks worker positions locally, checking real-time coordinates against site radius thresholds in meters using the mathematical Haversine formula.')}
+                    {t('Define operational yards and site centers directly inside the dashboard. Facivestx EdgeAI tracks worker positions locally, checking real-time coordinates against site radius thresholds in meters using the mathematical Haversine formula.')}
                   </p>
 
                   <div className="space-y-4">
@@ -873,7 +873,7 @@ export default function LandingPage() {
                     {t('Offline-First Infrastructure')}
                   </h3>
                   <p className="text-text-muted text-lg font-light leading-relaxed">
-                    {t('Designed specifically for high-risk remote sites like offshore platforms or deep mines. With a built-in IndexedDB queue, FaceShield EdgeAI operates completely disconnected. When network signals reappear, the sync agent pushes cached audits to PostgreSQL without conflict.')}
+                    {t('Designed specifically for high-risk remote sites like offshore platforms or deep mines. With a built-in IndexedDB queue, Facivestx EdgeAI operates completely disconnected. When network signals reappear, the sync agent pushes cached audits to PostgreSQL without conflict.')}
                   </p>
 
                   <div className="bg-bg-primary/80 border border-brand-500/25 p-5 rounded-2xl font-mono text-xs text-brand-300">
@@ -899,7 +899,7 @@ export default function LandingPage() {
                     {t('Behavioral Intelligence')}
                   </h3>
                   <p className="text-text-muted text-lg font-light">
-                    {t('FaceShield EdgeAI leverages machine learning to forecast fatigue cycles, anomalies in contractor schedules, and risk flags across high-impact facilities.')}
+                    {t('Facivestx EdgeAI leverages machine learning to forecast fatigue cycles, anomalies in contractor schedules, and risk flags across high-impact facilities.')}
                   </p>
                 </div>
 
@@ -1046,7 +1046,7 @@ export default function LandingPage() {
                     {t('Auditable Reporting & Analytics')}
                   </h3>
                   <p className="text-text-muted text-lg font-light leading-relaxed">
-                    {t('FaceShield EdgeAI delivers a robust reporting framework. Generate complex payroll compliance sheets, detailed contractor rosters, geofence alarm occurrences, and biometric match percentages in one click.')}
+                    {t('Facivestx EdgeAI delivers a robust reporting framework. Generate complex payroll compliance sheets, detailed contractor rosters, geofence alarm occurrences, and biometric match percentages in one click.')}
                   </p>
 
                   <div className="space-y-4">
@@ -1149,10 +1149,10 @@ export default function LandingPage() {
                     {t('14 // PLATFORM COMPARISON')}
                   </h2>
                   <h3 className="text-4xl md:text-5xl font-black font-papyrus">
-                    {t('The FaceShield EdgeAI Advantage')}
+                    {t('The Facivestx EdgeAI Advantage')}
                   </h3>
                   <p className="text-text-muted text-lg font-light">
-                    {t('How FaceShield EdgeAI bypasses legacy constraints to deliver reliable industrial-grade workforce security.')}
+                    {t('How Facivestx EdgeAI bypasses legacy constraints to deliver reliable industrial-grade workforce security.')}
                   </p>
                 </div>
 
@@ -1163,7 +1163,7 @@ export default function LandingPage() {
                       <tr className="bg-brand-950 border-b border-border-primary/20">
                         <th className="p-5 font-mono text-xs font-bold text-brand-400 uppercase tracking-widest">{t('Capabilities')}</th>
                         <th className="p-5 font-mono text-xs font-bold text-brand-400 uppercase tracking-widest">{t('Traditional Badging')}</th>
-                        <th className="p-5 font-mono text-xs font-bold text-brand-400 uppercase tracking-widest bg-brand-900/30">{t('FaceShield EdgeAI OS')}</th>
+                        <th className="p-5 font-mono text-xs font-bold text-brand-400 uppercase tracking-widest bg-brand-900/30">{t('Facivestx EdgeAI OS')}</th>
                       </tr>
                     </thead>
                     <tbody className="divide-y divide-border-primary/10 text-sm">
@@ -1271,7 +1271,7 @@ export default function LandingPage() {
                     {t('Client Success Stories')}
                   </h3>
                   <p className="text-text-muted text-lg font-light">
-                    {t('How FaceShield EdgeAI has stabilized security parameters across high-value global enterprises.')}
+                    {t('How Facivestx EdgeAI has stabilized security parameters across high-value global enterprises.')}
                   </p>
                 </div>
 
@@ -1283,12 +1283,12 @@ export default function LandingPage() {
                       title: t("Student Researcher (CS)")
                     },
                     {
-                      quote: t("For my thesis in neural biometrics, I compared FaceShield EdgeAI's local WASM tracking against legacy platforms. The face meshes built by Grish deliver incredible speed."),
+                      quote: t("For my thesis in neural biometrics, I compared Facivestx EdgeAI's local WASM tracking against legacy platforms. The face meshes built by Grish deliver incredible speed."),
                       author: "Devicharan",
                       title: t("Biometric Engineering Student")
                     },
                     {
-                      quote: t("Examining FaceShield EdgeAI's security schemas for my cybersecurity capstone proved its absolute integrity. The JWT/AES-GCM encryption is military-grade."),
+                      quote: t("Examining Facivestx EdgeAI's security schemas for my cybersecurity capstone proved its absolute integrity. The JWT/AES-GCM encryption is military-grade."),
                       author: "Hariprakash",
                       title: t("Cybersecurity Undergrad")
                     },
@@ -1329,7 +1329,7 @@ export default function LandingPage() {
                     {t('Meet the Engineering Crew')}
                   </h3>
                   <p className="text-text-muted text-lg font-light">
-                    {t('The core engineers behind the robust development of FaceShield EdgeAI OS.')}
+                    {t('The core engineers behind the robust development of Facivestx EdgeAI OS.')}
                   </p>
                 </div>
 
@@ -1377,7 +1377,7 @@ export default function LandingPage() {
                     },
                     {
                       q: t("Is contractor biometric information protected against data leakage?"),
-                      a: t("Absolutely. FaceShield EdgeAI does not save raw photographs or video files of worker faces. Our local ONNX neural engine (UltraFace + ArcFace) extracts deterministic L2-normalized 512-dimensional vector embeddings. Cosine similarity matches are then checked directly in PostgreSQL using a pgvector index with a strict threshold of 0.55 and duplicate prevention limit of 0.82, keeping biometric PII fully private.")
+                      a: t("Absolutely. Facivestx EdgeAI does not save raw photographs or video files of worker faces. Our local ONNX neural engine (UltraFace + ArcFace) extracts deterministic L2-normalized 512-dimensional vector embeddings. Cosine similarity matches are then checked directly in PostgreSQL using a pgvector index with a strict threshold of 0.55 and duplicate prevention limit of 0.82, keeping biometric PII fully private.")
                     },
                     {
                       q: t("What role types are supported under the Role-Based Access (RBAC) engine?"),
@@ -1426,7 +1426,7 @@ export default function LandingPage() {
                     </h3>
 
                     <p className="text-text-muted text-sm md:text-base leading-relaxed mb-8 max-w-xl mx-auto font-light">
-                      {t('Your enterprise onboarding petition is pending review. An official platform activation link with temporary credentials will be dispatched to')} <strong className="text-brand-400 font-mono">{requestForm.officialEmail}</strong> {t('once cleared by FaceShield EdgeAI platform administration.')}
+                      {t('Your enterprise onboarding petition is pending review. An official platform activation link with temporary credentials will be dispatched to')} <strong className="text-brand-400 font-mono">{requestForm.officialEmail}</strong> {t('once cleared by Facivestx EdgeAI platform administration.')}
                     </p>
 
                     <button
@@ -1559,7 +1559,7 @@ export default function LandingPage() {
                             onChange={(e) => setRequestForm({ ...requestForm, deploymentType: e.target.value })}
                             className="w-full bg-black/60 border border-brand-500/20 focus:border-brand-500 rounded-xl px-4 py-3 text-sm text-text-primary focus:outline-none transition-all font-mono"
                           >
-                            <option value="Cloud">{t('FaceShield EdgeAI Managed Cloud')}</option>
+                            <option value="Cloud">{t('Facivestx EdgeAI Managed Cloud')}</option>
                             <option value="On-Premise">{t('Isolated On-Premise Grid')}</option>
                           </select>
                         </div>
@@ -1747,7 +1747,7 @@ export default function LandingPage() {
                     {t('Secure Your Industrial Operations base')}
                   </h3>
                   <p className="text-text-muted text-base md:text-lg font-light leading-relaxed">
-                    {t('Deploy FaceShield EdgeAI within your workspace. Enhance identity management, eliminate badging loopholes, and guarantee compliance across remote field sites.')}
+                    {t('Deploy Facivestx EdgeAI within your workspace. Enhance identity management, eliminate badging loopholes, and guarantee compliance across remote field sites.')}
                   </p>
 
                   <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -1775,7 +1775,7 @@ export default function LandingPage() {
                   <div className="flex items-center space-x-2">
                     <ShieldCheck className="w-6 h-6 text-brand-500" />
                     <span className="text-xl font-bold tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-brand-300 via-brand-400 to-brand-500 font-papyrus">
-                      {t('FaceShield EdgeAI OS')}
+                      {t('Facivestx EdgeAI OS')}
                     </span>
                   </div>
                   <p className="text-xs text-text-muted leading-relaxed font-light">
@@ -1830,7 +1830,7 @@ export default function LandingPage() {
 
               <div className="max-w-7xl mx-auto border-t border-border-primary/10 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-text-muted/65 font-mono">
                 <div>
-                  &copy; {new Date().getFullYear()} {t('FaceShield EdgeAI Enterprise OS. Crafted by Girijesh, Godfrey, and Grish.')}
+                  &copy; {new Date().getFullYear()} {t('Facivestx EdgeAI Enterprise OS. Crafted by Girijesh, Godfrey, and Grish.')}
                 </div>
                 <div className="flex space-x-6 mt-4 md:mt-0">
                   <a href="#overview" className="hover:text-brand-400">{t('Security Policies')}</a>
@@ -1967,7 +1967,7 @@ function RoleMatrixWidget() {
           {t('9-Tier Role-Based Access Matrix')}
         </h3>
         <p className="text-text-muted text-lg font-light leading-relaxed">
-          {t('FaceShield EdgeAI guarantees a zero-trust architecture. Different organizational personas log into strictly custom-tailored command suites.')}
+          {t('Facivestx EdgeAI guarantees a zero-trust architecture. Different organizational personas log into strictly custom-tailored command suites.')}
         </p>
       </div>
 
@@ -2117,7 +2117,7 @@ function CommandLineTerminal({ personnel }: { personnel: string[] }) {
         <div className="flex items-center space-x-2">
           <Terminal className="w-4.5 h-4.5 text-brand-400" />
           <span className="font-bold text-text-secondary uppercase tracking-widest text-[10px]">
-            {t('FaceShield EdgeAI-Core-Logger.sh')}
+            {t('Facivestx EdgeAI-Core-Logger.sh')}
           </span>
         </div>
         <div className="flex space-x-1.5">
@@ -2133,7 +2133,7 @@ function CommandLineTerminal({ personnel }: { personnel: string[] }) {
         className="p-6 min-h-[300px] max-h-[320px] overflow-y-auto space-y-3 bg-[radial-gradient(ellipse_at_bottom,rgba(51,0,0,0.2),transparent)] text-brand-300 scrollbar-thin scrollbar-thumb-brand-900 scrollbar-track-transparent"
       >
         <div className="text-[10px] text-text-muted opacity-60 mb-2">
-          {t('FaceShield EdgeAI CLI Initialized. Encrypted Secure Tunnel Connected.')}
+          {t('Facivestx EdgeAI CLI Initialized. Encrypted Secure Tunnel Connected.')}
         </div>
 
         {logs.map((log, idx) => (

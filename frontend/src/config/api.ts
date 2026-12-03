@@ -21,21 +21,21 @@ const cleanUrl = (url: string | undefined, defaultPath: string, fallback: string
 export const API_BASE = cleanUrl(
   import.meta.env.VITE_API_URL,
   '/api/v1',
-  'https://faceshield-edgeai-backend.onrender.com'
+  'https://facivestx-edgeai-backend.onrender.com'
 );
 
 /** Python FastAPI biometrics engine (port 8000 locally) */
 export const BIOMETRICS_BASE = cleanUrl(
   import.meta.env.VITE_BIOMETRICS_URL,
   '/api/v1',
-  'https://faceshield-biometrics.onrender.com'
+  'https://facivestx-biometrics.onrender.com'
 );
 
 /** WebSocket / real-time connection URL (same as NestJS backend, no path) */
 export const SOCKET_URL = cleanUrl(
   import.meta.env.VITE_SOCKET_URL,
   '',
-  'https://faceshield-edgeai-backend.onrender.com'
+  'https://facivestx-edgeai-backend.onrender.com'
 );
 
 /** Terminal telemetry logger (dev-only, silently fails in production) */

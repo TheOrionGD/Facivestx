@@ -1,6 +1,6 @@
 async function main() {
   try {
-    const baseUrl = process.env.BACKEND_URL || 'https://faceshield-edgeai-backend.onrender.com';
+    const baseUrl = process.env.BACKEND_URL || 'https://facivestx-edgeai-backend.onrender.com';
     const loginRes = await fetch(`${baseUrl}/api/v1/auth/login`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },

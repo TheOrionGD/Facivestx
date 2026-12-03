@@ -1,4 +1,4 @@
-# 🛡️ FaceShield EdgeAI — NHAI Innovation Hackathon 7.0 Edge Authentication System
+# 🛡️ Facivestx EdgeAI — NHAI Innovation Hackathon 7.0 Edge Authentication System
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.9+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -51,20 +51,20 @@
 
 ## 📋 Executive Summary & Vision
 
-**FaceShield EdgeAI** is a highly accurate, lightweight, and entirely offline facial recognition, personal protective equipment (PPE) compliance, and passive liveness detection solution. Developed specifically for extreme environments and high-security zones, FaceShield EdgeAI is designed to integrate seamlessly into the existing **National Highways Authority of India (NHAI) Datalake 3.0** ecosystem.
+**Facivestx EdgeAI** is a highly accurate, lightweight, and entirely offline facial recognition, personal protective equipment (PPE) compliance, and passive liveness detection solution. Developed specifically for extreme environments and high-security zones, Facivestx EdgeAI is designed to integrate seamlessly into the existing **National Highways Authority of India (NHAI) Datalake 3.0** ecosystem.
 
-By combining local edge-intelligence models with a multi-signal identity trust framework, FaceShield EdgeAI delivers zero-trust biometric authentication, incident monitoring, and automatic data reconciliation without relying on active internet connections or expensive cloud-based APIs.
+By combining local edge-intelligence models with a multi-signal identity trust framework, Facivestx EdgeAI delivers zero-trust biometric authentication, incident monitoring, and automatic data reconciliation without relying on active internet connections or expensive cloud-based APIs.
 
 ### The NHAI Context & Challenge
-Highway construction sites, mountain passes, asset yards, and toll plazas frequently operate in locations with severe communication constraints. Underground tunnel projects, deep valleys, and remote rural stretches suffer from complete cellular blackout or high network jitter. Traditional biometric authentication systems fail in these environments because they default to cloud-based APIs (which timeout) or require continuous server sync. FaceShield EdgeAI solves this operational gap by operating with absolute local autonomy. 
+Highway construction sites, mountain passes, asset yards, and toll plazas frequently operate in locations with severe communication constraints. Underground tunnel projects, deep valleys, and remote rural stretches suffer from complete cellular blackout or high network jitter. Traditional biometric authentication systems fail in these environments because they default to cloud-based APIs (which timeout) or require continuous server sync. Facivestx EdgeAI solves this operational gap by operating with absolute local autonomy. 
 
 ### The Core Mission
 1. **Zero Network**: Execute 1:N facial searches, verify liveness, audit safety equipment compliance, and compile movement logs with zero network packets.
 2. **Zero Fraud**: Block printed photos, digital screen replays, duplicate registrations ("Ghost Workers"), and geofence drifts using a multi-factor trust compiler.
 3. **Instant Identity**: Authenticate workers and release gates in under 250 milliseconds using CPU-optimized ONNX models.
 
-### 🏢 Why FaceShield is Classified as "Enterprise-Level" for NHAI
-Although FaceShield EdgeAI is custom-built solely to address the requirements of the **NHAI Innovation Hackathon 7.0**, it is designed with **enterprise-level** robustness and features. It qualifies for this designation due to the following structural reasons:
+### 🏢 Why Facivestx is Classified as "Enterprise-Level" for NHAI
+Although Facivestx EdgeAI is custom-built solely to address the requirements of the **NHAI Innovation Hackathon 7.0**, it is designed with **enterprise-level** robustness and features. It qualifies for this designation due to the following structural reasons:
 - **Granular Multi-Tenant Partitioning**: Architected to support all NHAI regional zones, sites, and contractors nationally. Different zones can operate as distinct tenants with completely isolated user pools, sites, logs, and security parameters.
 - **9-Tier Role-Based Access Control (RBAC)**: Supports roles ranging from central Platform Administrator down to Zone Admins, Site Supervisors, Safety Auditors, Contractor Leads, and individual Workers.
 - **Government-Scale Cryptography**: Raw biometrics are never stored. Face templates are non-reversible 512-dimensional vector math hashes, and fingerprint templates are protected locally and in transit using military-grade **AES-256-CBC** encryption.
@@ -75,18 +75,18 @@ Although FaceShield EdgeAI is custom-built solely to address the requirements of
 
 ## 🏆 NHAI Innovation Hackathon 7.0 Alignment
 
-FaceShield EdgeAI has been engineered specifically to solve the core requirements outlined in the **NHAI Innovation Hackathon 7.0** challenge statement. Below is the direct matrix of how the system's technical design matches the evaluation criteria:
+Facivestx EdgeAI has been engineered specifically to solve the core requirements outlined in the **NHAI Innovation Hackathon 7.0** challenge statement. Below is the direct matrix of how the system's technical design matches the evaluation criteria:
 
-| Hackathon Criterion | FaceShield Engineering Solution | Implementation Proof / Code Link |
+| Hackathon Criterion | Facivestx Engineering Solution | Implementation Proof / Code Link |
 | :--- | :--- | :--- |
-| **1. 100% Offline Autonomy** | Local dual-database caching mirrors PostgreSQL profiles into SQLite at startup. Matches faces offline via memory-mapped NumPy vector dot products. | [offline_cache.py](file:///d:/Faceshield/biometrics_service/offline_cache.py) & [face_auth.py](file:///d:/Faceshield/biometrics_service/face_auth.py) |
-| **2. Low-Resource Edge Execution** | CPU-optimized ONNX runtime execution with memory-patterning disabled to run smoothly on low-power IoT kiosks or Raspberry Pi devices under 250ms. | [face_auth.py](file:///d:/Faceshield/biometrics_service/face_auth.py#L24-L35) |
-| **3. Anti-Spoofing & Liveness** | A local, CPU-based 3-Signal Passive Liveness Engine combining Laplacian Texture, Specular glare ratios, and HSV color distributions. Blocks prints/screens instantly. | [face_auth.py](file:///d:/Faceshield/biometrics_service/face_auth.py#L138) |
-| **4. Duplicate & Fraud Prevention** | Enforces a Similarity Threshold (similarity index $\ge 0.82$ matching) during worker enrollment to prevent contractor "Ghost Workers" and double enrollment. | [offline_cache.py](file:///d:/Faceshield/biometrics_service/offline_cache.py#L383) |
-| **5. NHAI Datalake 3.0 Integration** | Standardizes check-in transactions, site entries, and violations into the NHAI Unified Event Format (UEF-1.0). Auto-syncs via Service Workers when online, or supports offline encrypted JSON batch exports. | [datalake_adapter.py](file:///d:/Faceshield/biometrics_service/datalake_adapter.py) |
-| **6. Site Safety Compliance** | Executes real-time OpenCV HSV color range scanning to verify safety Helmets, High-Visibility Vests, and Masks before unlocking the physical gate. | [ppe_detector.py](file:///d:/Faceshield/biometrics_service/ppe_detector.py) |
-| **7. Multi-Signal Identity Trust** | Uses a weighted composite Trust Score (Face, Liveness, Geofence GPS, Device ID, and Behavior patterns) to ensure high-assurance entry decisions. | [risk_engine.py](file:///d:/Faceshield/biometrics_service/risk_engine.py) |
-| **8. Cryptographic Data Privacy** | Ensures data sovereignty by converting faces to non-reversible 512D vector embeddings, and encrypting fingerprints with AES-256-CBC. | [schema.prisma](file:///d:/Faceshield/backend/prisma/schema.prisma) |
+| **1. 100% Offline Autonomy** | Local dual-database caching mirrors PostgreSQL profiles into SQLite at startup. Matches faces offline via memory-mapped NumPy vector dot products. | [offline_cache.py](file:///d:/Facivestx/biometrics_service/offline_cache.py) & [face_auth.py](file:///d:/Facivestx/biometrics_service/face_auth.py) |
+| **2. Low-Resource Edge Execution** | CPU-optimized ONNX runtime execution with memory-patterning disabled to run smoothly on low-power IoT kiosks or Raspberry Pi devices under 250ms. | [face_auth.py](file:///d:/Facivestx/biometrics_service/face_auth.py#L24-L35) |
+| **3. Anti-Spoofing & Liveness** | A local, CPU-based 3-Signal Passive Liveness Engine combining Laplacian Texture, Specular glare ratios, and HSV color distributions. Blocks prints/screens instantly. | [face_auth.py](file:///d:/Facivestx/biometrics_service/face_auth.py#L138) |
+| **4. Duplicate & Fraud Prevention** | Enforces a Similarity Threshold (similarity index $\ge 0.82$ matching) during worker enrollment to prevent contractor "Ghost Workers" and double enrollment. | [offline_cache.py](file:///d:/Facivestx/biometrics_service/offline_cache.py#L383) |
+| **5. NHAI Datalake 3.0 Integration** | Standardizes check-in transactions, site entries, and violations into the NHAI Unified Event Format (UEF-1.0). Auto-syncs via Service Workers when online, or supports offline encrypted JSON batch exports. | [datalake_adapter.py](file:///d:/Facivestx/biometrics_service/datalake_adapter.py) |
+| **6. Site Safety Compliance** | Executes real-time OpenCV HSV color range scanning to verify safety Helmets, High-Visibility Vests, and Masks before unlocking the physical gate. | [ppe_detector.py](file:///d:/Facivestx/biometrics_service/ppe_detector.py) |
+| **7. Multi-Signal Identity Trust** | Uses a weighted composite Trust Score (Face, Liveness, Geofence GPS, Device ID, and Behavior patterns) to ensure high-assurance entry decisions. | [risk_engine.py](file:///d:/Facivestx/biometrics_service/risk_engine.py) |
+| **8. Cryptographic Data Privacy** | Ensures data sovereignty by converting faces to non-reversible 512D vector embeddings, and encrypting fingerprints with AES-256-CBC. | [schema.prisma](file:///d:/Facivestx/backend/prisma/schema.prisma) |
 
 > [!IMPORTANT]
 > **Key Assessment Matrix for Evaluators:**
@@ -99,25 +99,25 @@ FaceShield EdgeAI has been engineered specifically to solve the core requirement
 ## 🚀 Core Technical Innovations
 
 ### 1. 3-Signal Passive Liveness Engine
-Traditional liveness verification requires either high-end GPUs to run heavy deep networks (like Silent-Face-Anti-Spoofing) or active user interaction (smiling, blinking, head-turning), which slows down gate throughput. FaceShield EdgeAI implements a lightweight validation pipeline combining three distinct signals computed on CPU:
+Traditional liveness verification requires either high-end GPUs to run heavy deep networks (like Silent-Face-Anti-Spoofing) or active user interaction (smiling, blinking, head-turning), which slows down gate throughput. Facivestx EdgeAI implements a lightweight validation pipeline combining three distinct signals computed on CPU:
 - *Laplacian Texture Variance*: Live human skin exhibits soft gradients and high-frequency edge details. Flat printed photos or screens display artificial sharpness patterns or uniform micro-blur. The engine calculates the Laplacian variance ($\sigma^2$) of the face crop, rejecting values that fall outside typical organic thresholds.
 - *Specular Highlight Analysis*: Natural skin reflects ambient light with a specific specular profile, producing glare spots. Matte printouts reflect light uniformly (diffuse reflection), while digital screens produce high-intensity polar highlights. The engine monitors pixels with luminance $> 230$ in grayscale, expecting a specular coverage of $0.5\%$ to $8.0\%$ of the face area.
 - *HSV Skin-Tone Saturation Distribution*: Tracks color spreads to filter black-and-white printouts and digital replays. Human skin is mapped into a specific Hue band ($H \in [0, 25] \cup [160, 180]$) in HSV space. The standard deviation of the Saturation ($S$) channel is computed; compressed replays or printouts have collapsed saturation distributions.
 
 ### 2. Decoupled Dual-Database Caching
-To execute rapid facial identification offline, FaceShield EdgeAI decouples the primary transaction DB from the edge matching engine:
+To execute rapid facial identification offline, Facivestx EdgeAI decouples the primary transaction DB from the edge matching engine:
 - The cloud backend runs PostgreSQL equipped with `pgvector` to indexing face embeddings.
-- Each edge kiosk maintains a thread-safe, local SQLite database ([fencein_cache.db](file:///d:/Faceshield/biometrics_service/fencein_cache.db)) acting as an active read-only mirror of the tenant's user profiles.
+- Each edge kiosk maintains a thread-safe, local SQLite database ([fencein_cache.db](file:///d:/Facivestx/biometrics_service/fencein_cache.db)) acting as an active read-only mirror of the tenant's user profiles.
 - When online, a sync daemon updates the SQLite mirror. When offline, 1:N searches are run by reading SQLite embeddings, loading them into memory, and executing parallelized cosine similarity matrix multiplications using NumPy.
 
 ### 3. OpenCV-Based PPE Compliance Auditing
-Rather than treating safety compliance as a separate step, FaceShield integrates safety checks directly into the verification gate loop. Using OpenCV, the system divides the bounding box of the worker into specific regions of interest (ROI):
+Rather than treating safety compliance as a separate step, Facivestx integrates safety checks directly into the verification gate loop. Using OpenCV, the system divides the bounding box of the worker into specific regions of interest (ROI):
 - **Helmet Check**: The top $35\%$ of the frame (above the face box) is checked in HSV space to match yellow, orange, white, red, or blue hard hats.
 - **Safety Vest Check**: The torso region (middle $35\%$ to $80\%$ of the frame) is scanned for high-visibility fluorescent yellow, green, and orange pigments.
 - **Mask Check**: The lower $45\%$ of the face box is analyzed to verify if skin pixels are obstructed by a protective fabric mask.
 
 ### 4. Composite Identity Trust Scoring
-Binary matching (Yes/No) is highly vulnerable to threshold bypasses and environmental noise. FaceShield compiles a multi-factor **Identity Trust Score**:
+Binary matching (Yes/No) is highly vulnerable to threshold bypasses and environmental noise. Facivestx compiles a multi-factor **Identity Trust Score**:
 $$\text{Trust Score} = (\text{FaceMatch} \times 0.40) + (\text{Liveness} \times 0.25) + (\text{Geofence} \times 0.15) + (\text{Device} \times 0.10) + (\text{Behavior} \times 0.10)$$
 - **FaceMatch**: Cosine similarity value returned by the local matching engine.
 - **Liveness**: Composite liveness index returned by the 3-signal scanner.
@@ -130,41 +130,41 @@ $$\text{Trust Score} = (\text{FaceMatch} \times 0.40) + (\text{Liveness} \times 
 
 ## 🌟 Core System Features
 
-We categorize the key features of **FaceShield EdgeAI** across its multi-service codebase:
+We categorize the key features of **Facivestx EdgeAI** across its multi-service codebase:
 
 ### 🧠 1. AI-Powered Biometrics & Liveness
-- **Real-Time Edge Face Detection**: CPU-optimized local inference using UltraFace ONNX session loaded within [face_auth.py](file:///d:/Faceshield/biometrics_service/face_auth.py).
-- **ArcFace Feature Extraction**: Generates deep 512-dimensional normalized face keypoint embedding vectors in local memory inside [face_auth.py](file:///d:/Faceshield/biometrics_service/face_auth.py).
-- **3-Signal Passive Liveness Engine**: Implements a lightweight validation pipeline combining Laplacian Texture Variance, Specular Highlight Analysis, and HSV Skin-Tone Saturation Distribution inside [face_auth.py](file:///d:/Faceshield/biometrics_service/face_auth.py) to block screen replays and printed photos.
-- **OpenCV-Based PPE Compliance Auditing**: Performs real-time color range thresholding in HSV color space to verify safety gear (Helmets, Safety Vests, and Face Masks) inside [ppe_detector.py](file:///d:/Faceshield/biometrics_service/ppe_detector.py) before triggering the gate release.
+- **Real-Time Edge Face Detection**: CPU-optimized local inference using UltraFace ONNX session loaded within [face_auth.py](file:///d:/Facivestx/biometrics_service/face_auth.py).
+- **ArcFace Feature Extraction**: Generates deep 512-dimensional normalized face keypoint embedding vectors in local memory inside [face_auth.py](file:///d:/Facivestx/biometrics_service/face_auth.py).
+- **3-Signal Passive Liveness Engine**: Implements a lightweight validation pipeline combining Laplacian Texture Variance, Specular Highlight Analysis, and HSV Skin-Tone Saturation Distribution inside [face_auth.py](file:///d:/Facivestx/biometrics_service/face_auth.py) to block screen replays and printed photos.
+- **OpenCV-Based PPE Compliance Auditing**: Performs real-time color range thresholding in HSV color space to verify safety gear (Helmets, Safety Vests, and Face Masks) inside [ppe_detector.py](file:///d:/Facivestx/biometrics_service/ppe_detector.py) before triggering the gate release.
 
 ### 📶 2. Offline Autonomy & Resilience
-- **Decoupled SQLite Mirroring**: Cache-mirrors PostgreSQL profiles to a local thread-safe SQLite database ([offline_cache.py](file:///d:/Faceshield/biometrics_service/offline_cache.py)) for infinite offline autonomy.
-- **High-Speed Cosine Match**: Computes in-memory 1:N face vector cosine similarity using NumPy matrix dot products inside [offline_cache.py](file:///d:/Faceshield/biometrics_service/offline_cache.py) under 250 milliseconds.
-- **Local SQLite Watchlist**: Flags blacklisted, suspended, or high-risk individuals locally at the edge gate inside [watchlist.py](file:///d:/Faceshield/biometrics_service/watchlist.py).
-- **Service Worker & Local Event Queue**: Queues check-in records in IndexedDB and SQLite datalake event queues inside [datalake_adapter.py](file:///d:/Faceshield/biometrics_service/datalake_adapter.py) for automatic deferred synchronization when network becomes available.
+- **Decoupled SQLite Mirroring**: Cache-mirrors PostgreSQL profiles to a local thread-safe SQLite database ([offline_cache.py](file:///d:/Facivestx/biometrics_service/offline_cache.py)) for infinite offline autonomy.
+- **High-Speed Cosine Match**: Computes in-memory 1:N face vector cosine similarity using NumPy matrix dot products inside [offline_cache.py](file:///d:/Facivestx/biometrics_service/offline_cache.py) under 250 milliseconds.
+- **Local SQLite Watchlist**: Flags blacklisted, suspended, or high-risk individuals locally at the edge gate inside [watchlist.py](file:///d:/Facivestx/biometrics_service/watchlist.py).
+- **Service Worker & Local Event Queue**: Queues check-in records in IndexedDB and SQLite datalake event queues inside [datalake_adapter.py](file:///d:/Facivestx/biometrics_service/datalake_adapter.py) for automatic deferred synchronization when network becomes available.
 
 ### 🔒 3. Enterprise Security & Encryption
 - **Relational pgvector Matching**: Centralized similarity matching within single-tenant database partitions using PostgreSQL `pgvector` in the backend gateway.
 - **AES-256-CBC Encryption**: Fingerprint minutiae templates are encrypted locally using AES-256-CBC (key derived via scrypt from `JWT_SECRET`) prior to database storage.
-- **Flat Vector Variance Trap**: Evaluates face embedding vector variance inside [face_auth.py](file:///d:/Faceshield/biometrics_service/face_auth.py) (blocks attacks utilizing flat mock/uniform bypass arrays where variance $< 1\text{e-}4$).
+- **Flat Vector Variance Trap**: Evaluates face embedding vector variance inside [face_auth.py](file:///d:/Facivestx/biometrics_service/face_auth.py) (blocks attacks utilizing flat mock/uniform bypass arrays where variance $< 1\text{e-}4$).
 - **9-Tier RBAC Guard System**: NestJS guards (`JwtAuthGuard`, `TenantGuard`, `RolesGuard`) enforce strict tenant-level and role-level isolation from Platform Administrator down to site Worker.
 
 ### 📊 4. Administration & Site Analytics
 - **Multi-Tenant Provisioning**: Safe atomic NestJS database transactions to generate isolated tenant boundaries, organization codes, and tenant administrators.
-- **Decayed Risk Scoring**: Tracks worker risk parameters (0–100 scale) with a daily decay rate of 2 points per 24 hours inside [risk_engine.py](file:///d:/Faceshield/biometrics_service/risk_engine.py).
-- **Journey Timeline Builder**: Renders offline worker zone movements (Entries, Exits, Zone Changes, Breaks) and daily site snapshots inside [journey_tracker.py](file:///d:/Faceshield/biometrics_service/journey_tracker.py).
-- **AI Site Health Score**: Evaluates daily compound site health indices based on helmet/vest safety compliance, check-in latency, and identity trust inside [journey_tracker.py](file:///d:/Faceshield/biometrics_service/journey_tracker.py).
+- **Decayed Risk Scoring**: Tracks worker risk parameters (0–100 scale) with a daily decay rate of 2 points per 24 hours inside [risk_engine.py](file:///d:/Facivestx/biometrics_service/risk_engine.py).
+- **Journey Timeline Builder**: Renders offline worker zone movements (Entries, Exits, Zone Changes, Breaks) and daily site snapshots inside [journey_tracker.py](file:///d:/Facivestx/biometrics_service/journey_tracker.py).
+- **AI Site Health Score**: Evaluates daily compound site health indices based on helmet/vest safety compliance, check-in latency, and identity trust inside [journey_tracker.py](file:///d:/Facivestx/biometrics_service/journey_tracker.py).
 
 ### 🔄 5. Integration Adapter
-- **Unified Event Format (UEF-1.0)**: Adapts all edge check-ins, registrations, and incident telemetry into a standardized JSON schema inside [datalake_adapter.py](file:///d:/Faceshield/biometrics_service/datalake_adapter.py).
+- **Unified Event Format (UEF-1.0)**: Adapts all edge check-ins, registrations, and incident telemetry into a standardized JSON schema inside [datalake_adapter.py](file:///d:/Facivestx/biometrics_service/datalake_adapter.py).
 - **Airgapped Batch Export**: Exports pending event queues into encrypted JSON batches to transfer via physical drives from permanently offline terrains.
 
 ---
 
 ## 🛠️ Detailed System Architecture
 
-FaceShield EdgeAI implements a decentralized, three-tier architecture:
+Facivestx EdgeAI implements a decentralized, three-tier architecture:
 
 ```mermaid
 graph TD
@@ -222,7 +222,7 @@ sequenceDiagram
 
 ## 🔁 Guided Enrollment & Registration Workflow
 
-To eliminate contractor fraud, duplicate registrations, and "ghost workers" at the source, FaceShield enforces a strict multi-step onboarding wizard:
+To eliminate contractor fraud, duplicate registrations, and "ghost workers" at the source, Facivestx enforces a strict multi-step onboarding wizard:
 
 ```text
  [Initial Login] 
@@ -270,7 +270,7 @@ To eliminate contractor fraud, duplicate registrations, and "ghost workers" at t
 
 ## 🧠 AI Pipeline & Computer Vision Specifications
 
-FaceShield EdgeAI relies on lightweight ONNX (Open Neural Network Exchange) models and traditional computer vision algorithms to run inferences efficiently on low-power edge CPUs.
+Facivestx EdgeAI relies on lightweight ONNX (Open Neural Network Exchange) models and traditional computer vision algorithms to run inferences efficiently on low-power edge CPUs.
 
 ```text
   [Camera Input BGR Frame]
@@ -333,10 +333,10 @@ If the variance $\sigma^2(\Delta f) < 100$, the frame is flagged as blurred.
 
 ## 📁 Module & File Directory Structure
 
-The FaceShield repository is organized as a decoupled monorepo containing frontend, backend, and biometrics services:
+The Facivestx repository is organized as a decoupled monorepo containing frontend, backend, and biometrics services:
 
 ```text
-d:\Faceshield
+d:\Facivestx
 ├── .env                              # Global system configuration environment file
 ├── package.json                      # Monorepo task definitions
 ├── start.bat                         # Interactive PowerShell/CMD services launcher
@@ -380,13 +380,13 @@ d:\Faceshield
 
 | File Name | Location | Responsibility |
 | :--- | :--- | :--- |
-| [face_auth.py](file:///d:/Faceshield/biometrics_service/face_auth.py) | `biometrics_service/` | Loads ONNX sessions; processes UltraFace/ArcFace pipelines; computes Laplacian, Specular, and HSV liveness scores. |
-| [offline_cache.py](file:///d:/Faceshield/biometrics_service/offline_cache.py) | `biometrics_service/` | Establishes the SQLite cache; runs parallel 1:N cosine matches using NumPy matrix multiplications. |
-| [datalake_adapter.py](file:///d:/Faceshield/biometrics_service/datalake_adapter.py) | `biometrics_service/` | Wraps event data in UEF-1.0 schemas; queues check-ins locally; manages synchronization buffers. |
-| [ppe_detector.py](file:///d:/Faceshield/biometrics_service/ppe_detector.py) | `biometrics_service/` | Extracts Head, Torso, and Mouth regions; performs HSV range filtering for Safety Helmets, Vests, and Masks. |
-| [risk_engine.py](file:///d:/Faceshield/biometrics_service/risk_engine.py) | `biometrics_service/` | Handles threat logs, compiling safety violation histories and applying risk score decay. |
-| [schema.prisma](file:///d:/Faceshield/backend/prisma/schema.prisma) | `backend/prisma/` | Defines tables for Tenants, Sites, Users, and Attendance; specifies pgvector properties and PostgreSQL index options. |
-| [start.bat](file:///d:/Faceshield/start.bat) | Root | System launcher console that prepares environments, sets environment variables, and launches services. |
+| [face_auth.py](file:///d:/Facivestx/biometrics_service/face_auth.py) | `biometrics_service/` | Loads ONNX sessions; processes UltraFace/ArcFace pipelines; computes Laplacian, Specular, and HSV liveness scores. |
+| [offline_cache.py](file:///d:/Facivestx/biometrics_service/offline_cache.py) | `biometrics_service/` | Establishes the SQLite cache; runs parallel 1:N cosine matches using NumPy matrix multiplications. |
+| [datalake_adapter.py](file:///d:/Facivestx/biometrics_service/datalake_adapter.py) | `biometrics_service/` | Wraps event data in UEF-1.0 schemas; queues check-ins locally; manages synchronization buffers. |
+| [ppe_detector.py](file:///d:/Facivestx/biometrics_service/ppe_detector.py) | `biometrics_service/` | Extracts Head, Torso, and Mouth regions; performs HSV range filtering for Safety Helmets, Vests, and Masks. |
+| [risk_engine.py](file:///d:/Facivestx/biometrics_service/risk_engine.py) | `biometrics_service/` | Handles threat logs, compiling safety violation histories and applying risk score decay. |
+| [schema.prisma](file:///d:/Facivestx/backend/prisma/schema.prisma) | `backend/prisma/` | Defines tables for Tenants, Sites, Users, and Attendance; specifies pgvector properties and PostgreSQL index options. |
+| [start.bat](file:///d:/Facivestx/start.bat) | Root | System launcher console that prepares environments, sets environment variables, and launches services. |
 
 ---
 
@@ -528,7 +528,7 @@ Serves as the central administration portal, managing tenants, authentication, a
 ## 🗄️ Database Schema & Table Designs
 
 ### 1. Cloud PostgreSQL Schema (`Prisma Core Model`)
-The primary database design handles multi-tenant structural divisions. The Prisma schema is located at [schema.prisma](file:///d:/Faceshield/backend/prisma/schema.prisma).
+The primary database design handles multi-tenant structural divisions. The Prisma schema is located at [schema.prisma](file:///d:/Facivestx/backend/prisma/schema.prisma).
 
 ```prisma
 datasource db {
@@ -766,7 +766,7 @@ All data transferred from the offline edge to the cloud NHAI Datalake 3.0 must m
 
 ## ⚙️ Service Worker Sync Policy & Algorithms
 
-To ensure data integrity under highly unstable edge connectivity, FaceShield implements a robust client-side sync scheduler using IndexedDB storage and modern Service Workers:
+To ensure data integrity under highly unstable edge connectivity, Facivestx implements a robust client-side sync scheduler using IndexedDB storage and modern Service Workers:
 
 ```text
   [Offline Transaction]
@@ -836,7 +836,7 @@ async function flushLocalIndexedDBQueue() {
 
 ## 🔒 Security, Cryptography & Privacy Assessment
 
-FaceShield EdgeAI employs a multi-tiered security framework to protect sensitive biometric records and audit trails.
+Facivestx EdgeAI employs a multi-tiered security framework to protect sensitive biometric records and audit trails.
 
 ```text
   [Raw Video Frame] ──> Laplacian / Specular Highlight / HSV Saturation Scans
@@ -871,7 +871,7 @@ FaceShield EdgeAI employs a multi-tiered security framework to protect sensitive
 - **Data Protection**: Fingerprint templates are converted to Base64 encrypted strings before database insertion. Raw images are instantly purged from system memory once embeddings are extracted.
 
 ### 2. Flat Vector Injection Trap
-Bad actors may attempt to bypass matching systems by injecting uniform flat vectors (e.g. all zeros or ones) directly into the API socket. FaceShield's liveness engine audits the generated embedding array:
+Bad actors may attempt to bypass matching systems by injecting uniform flat vectors (e.g. all zeros or ones) directly into the API socket. Facivestx's liveness engine audits the generated embedding array:
 - It computes the variance of the 512D vector elements.
 - Human face embeddings are highly dynamic; flat injection arrays yield a variance near zero.
 - The pipeline rejects any embedding where:
@@ -891,7 +891,7 @@ This raises a `CRITICAL` spoof alarm.
 
 ## 📊 Competitive Differentiators Matrix
 
-| Performance Category | FaceShield EdgeAI | Cloud-Based Biometric Systems |
+| Performance Category | Facivestx EdgeAI | Cloud-Based Biometric Systems |
 | :--- | :--- | :--- |
 | **Network Dependency** | **100% Autonomy**. Operates indefinitely in deep tunnels or mountain passes. | **High Dependency**. Fails completely during network blackouts. |
 | **Verification Speed** | **Sub-250ms**. Inferences run locally on edge hardware. | **1.5s to 4.5s**. Suffers from internet latency and round-trip delays. |
@@ -904,7 +904,7 @@ This raises a `CRITICAL` spoof alarm.
 
 ## ⚙️ Kiosk Hardware Compatibility & Sizing Specs
 
-To deployment FaceShield at physical gate kiosks, follow the hardware recommendations and memory sizing guide:
+To deployment Facivestx at physical gate kiosks, follow the hardware recommendations and memory sizing guide:
 
 ### 1. Recommended Edge Hardware Specification
 - **Processors**: Raspberry Pi 5 (8GB RAM model) OR Intel N100 Mini PC (8GB LPDDR5, 128GB SSD).
@@ -927,7 +927,7 @@ The database footprint scales linearly with employee enrollment counts:
 
 ## 💻 Local Setup & Execution Guide
 
-The system includes a central console launcher script, [start.bat](file:///d:/Faceshield/start.bat), to bootstrap all local microservices.
+The system includes a central console launcher script, [start.bat](file:///d:/Facivestx/start.bat), to bootstrap all local microservices.
 
 ### 📋 Prerequisites
 - **Node.js** (v18.0.0 or higher)
@@ -937,9 +937,9 @@ The system includes a central console launcher script, [start.bat](file:///d:/Fa
 
 ### ⚙️ Environment Configuration
 Create environment configuration files in each service directory using the templates:
-- Root environment variables: [.env](file:///d:/Faceshield/.env)
-- Backend gateway environment: [backend/.env](file:///d:/Faceshield/backend/.env)
-- Biometrics microservice environment: [biometrics_service/.env](file:///d:/Faceshield/biometrics_service/.env)
+- Root environment variables: [.env](file:///d:/Facivestx/.env)
+- Backend gateway environment: [backend/.env](file:///d:/Facivestx/backend/.env)
+- Biometrics microservice environment: [biometrics_service/.env](file:///d:/Facivestx/biometrics_service/.env)
 
 ### ⚡ Launching the Environment
 Open a terminal in the root workspace directory and run the launcher:
@@ -957,14 +957,14 @@ Choose from the interactive menu:
 ## ☁️ Deployment Guide
 
 For details on cloud deployment to **Vercel** (Frontend), **Render** (Backend NestJS & Biometrics Python Service), and **Supabase** (PostgreSQL database with `pgvector`), please refer to the deployment manual:
-- 📖 [Deployment Guide (guide.md)](file:///d:/Faceshield/guide.md)
+- 📖 [Deployment Guide (guide.md)](file:///d:/Facivestx/guide.md)
 
 ### Production Routing Endpoints
 Once the cloud deployment completes successfully:
-- **Client UI Dashboard**: [https://faceshield-edgeai.vercel.app](https://faceshield-edgeai.vercel.app)
-- **API Gateway Gateway**: [https://faceshield-edgeai-backend.onrender.com/api/v1](https://faceshield-edgeai-backend.onrender.com/api/v1)
-- **API Swagger Documentation**: [https://faceshield-edgeai-backend.onrender.com/api/docs](https://faceshield-edgeai-backend.onrender.com/api/docs)
-- **Biometrics Health Engine**: [https://faceshield-biometrics.onrender.com/api/biometrics/health](https://faceshield-biometrics.onrender.com/api/biometrics/health)
+- **Client UI Dashboard**: [https://facivestx-edgeai.vercel.app](https://facivestx-edgeai.vercel.app)
+- **API Gateway Gateway**: [https://facivestx-edgeai-backend.onrender.com/api/v1](https://facivestx-edgeai-backend.onrender.com/api/v1)
+- **API Swagger Documentation**: [https://facivestx-edgeai-backend.onrender.com/api/docs](https://facivestx-edgeai-backend.onrender.com/api/docs)
+- **Biometrics Health Engine**: [https://facivestx-biometrics.onrender.com/api/biometrics/health](https://facivestx-biometrics.onrender.com/api/biometrics/health)
 - **Telemetry Security Logger**: Port `5566`
 
 ---
@@ -1001,7 +1001,7 @@ You can execute the internal test session script to verify neural throughput:
 ```powershell
 python biometrics_service/face_auth.py --test-session
 ```
-If you encounter `bad_alloc` memory errors on low-memory edge devices, ensure the session options are configured as follows inside [face_auth.py](file:///d:/Faceshield/biometrics_service/face_auth.py):
+If you encounter `bad_alloc` memory errors on low-memory edge devices, ensure the session options are configured as follows inside [face_auth.py](file:///d:/Facivestx/biometrics_service/face_auth.py):
 ```python
 opts = onnxruntime.SessionOptions()
 opts.enable_mem_pattern = False
@@ -1044,7 +1044,7 @@ powershell -ExecutionPolicy Bypass -File .\kill-ports.ps1
 
 ## 👥 Team & Project Governance
 
-FaceShield EdgeAI is developed and maintained by **Team Arjun** for the **NHAI Innovation Hackathon 7.0**:
+Facivestx EdgeAI is developed and maintained by **Team Arjun** for the **NHAI Innovation Hackathon 7.0**:
 - **Arjun S N** — *Team Leader & System Architect*
 - **Godfrey T R** — *Team Member & System Developer*
 
@@ -1052,9 +1052,9 @@ FaceShield EdgeAI is developed and maintained by **Team Arjun** for the **NHAI I
 
 ## 🏁 Project Conclusion
 
-**FaceShield EdgeAI** represents an uncompromisable biometric identity framework engineered for high-security, remote, and zero-network zones. By moving deep learning neural inferences, multi-signal liveness detection, safety audits, and database comparisons to the physical edge, the system achieves complete operational autonomy. 
+**Facivestx EdgeAI** represents an uncompromisable biometric identity framework engineered for high-security, remote, and zero-network zones. By moving deep learning neural inferences, multi-signal liveness detection, safety audits, and database comparisons to the physical edge, the system achieves complete operational autonomy. 
 
-Our hybrid database architecture, standardized Datalake 3.0 adapter, and robust security safeguards ensure that FaceShield EdgeAI is uniquely aligned with the vision of the NHAI Innovation Hackathon 7.0. FaceShield EdgeAI delivers an uncompromisable, zero-fraud, and zero-network identity frontier ready to protect NHAI's critical assets across the nation.
+Our hybrid database architecture, standardized Datalake 3.0 adapter, and robust security safeguards ensure that Facivestx EdgeAI is uniquely aligned with the vision of the NHAI Innovation Hackathon 7.0. Facivestx EdgeAI delivers an uncompromisable, zero-fraud, and zero-network identity frontier ready to protect NHAI's critical assets across the nation.
 
 ---
-*Zero Network. Zero Fraud. Instant Identity. Powered by FaceShield EdgeAI.*
+*Zero Network. Zero Fraud. Instant Identity. Powered by Facivestx EdgeAI.*

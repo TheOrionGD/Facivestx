@@ -193,7 +193,7 @@ def health_check():
     """Root health check endpoint for Render.com deployment monitoring."""
     return {
         "status": "healthy",
-        "service": "FaceShield Biometrics Engine",
+        "service": "Facivestx Biometrics Engine",
         "version": "2.0.0"
     }
 
@@ -207,7 +207,7 @@ def health():
     """Secondary health check endpoint."""
     return {
         "status": "healthy",
-        "service": "FaceShield Biometrics Engine",
+        "service": "Facivestx Biometrics Engine",
         "version": "2.0.0"
     }
 

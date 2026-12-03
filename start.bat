@@ -1,6 +1,6 @@
 @echo off
 setlocal EnableDelayedExpansion
-title FaceShield Enterprise OS Launcher [v2.0.0-production]
+title Facivestx Enterprise OS Launcher [v2.0.0-production]
 color 0B
 
 :MENU
@@ -43,7 +43,7 @@ goto MENU
 cls
 cd /d "%~dp0"
 echo   ==================================================================
-echo   [!] INITIATING FACESHIELD SYSTEM BOOT SEQUENCE
+echo   [!] INITIATING FACIVESTX SYSTEM BOOT SEQUENCE
 echo   ==================================================================
 echo.
 echo   [%date% %time%] [INFO] Allocating resources and preparing launch...
@@ -67,7 +67,7 @@ echo   [%date% %time%] [INFO] [STAGE 3/4] Verifying Environment Connection Secre
 ping 127.0.0.1 -n 2 > nul
 
 :: Spawning dedicated terminal for DB initialization and env connection testing (no pause on exit)
-start "FaceShield Setup and Verification" /wait cmd /c "color 0E && title FaceShield Setup and Verification && echo [%date% %time%] [INFO] Starting Schema Sync and Keys Test... && cd backend && echo. && echo === [1/3] Syncing Prisma Database Schema === && call npx prisma db push --schema=prisma/schema.prisma && echo. && echo === [2/3] Testing Cloudinary connection via Backend === && call npm run cloudinary:test && echo. && cd .. && echo [SUCCESS] Database and credential verification complete! || (echo. && echo [ERROR] Database/Connection verification failed. Please check credentials. && exit /b 1)"
+start "Facivestx Setup and Verification" /wait cmd /c "color 0E && title Facivestx Setup and Verification && echo [%date% %time%] [INFO] Starting Schema Sync and Keys Test... && cd backend && echo. && echo === [1/3] Syncing Prisma Database Schema === && call npx prisma db push --schema=prisma/schema.prisma && echo. && echo === [2/3] Testing Cloudinary connection via Backend === && call npm run cloudinary:test && echo. && cd .. && echo [SUCCESS] Database and credential verification complete! || (echo. && echo [ERROR] Database/Connection verification failed. Please check credentials. && exit /b 1)"
 
 if errorlevel 1 (
     echo   [%date% %time%] [ERROR] Verification terminal reported errors. Halting boot sequence.
@@ -132,25 +132,25 @@ echo   [%date% %time%] [INFO] [STAGE 5/5] Activating Distributed Micro-services.
 ping 127.0.0.1 -n 2 > nul
 
 echo   [%date% %time%] [ACTION] Spinning up Python Biometric OpenCV Engine (Port 8000)...
-start "FaceShield Biometrics [Python]" cmd /c "cd biometrics_service && call start_service.bat <nul"
+start "Facivestx Biometrics [Python]" cmd /c "cd biometrics_service && call start_service.bat <nul"
 
 :: Wait exactly 4 seconds for Python to initialize
 ping 127.0.0.1 -n 5 > nul
 
 echo   [%date% %time%] [ACTION] Spinning up NestJS API Gateway (Port 3456)...
-start "FaceShield Backend [Core]" cmd /c "color 0A && title FaceShield API Gateway [PORT: 3456] && echo [%date% %time%] [INFO] Booting NestJS Backend Engine... && cd backend && npm run start:dev <nul"
+start "Facivestx Backend [Core]" cmd /c "color 0A && title Facivestx API Gateway [PORT: 3456] && echo [%date% %time%] [INFO] Booting NestJS Backend Engine... && cd backend && npm run start:dev <nul"
 
 :: Wait exactly 5 seconds
 ping 127.0.0.1 -n 6 > nul
 
 echo   [%date% %time%] [ACTION] Spinning up Vite Interactive UI (Port 2345)...
-start "FaceShield Frontend [UI]" cmd /c "color 0D && title FaceShield User Interface [PORT: 2345] && echo [%date% %time%] [INFO] Booting React Client Engine... && cd frontend && npm run dev <nul"
+start "Facivestx Frontend [UI]" cmd /c "color 0D && title Facivestx User Interface [PORT: 2345] && echo [%date% %time%] [INFO] Booting React Client Engine... && cd frontend && npm run dev <nul"
 
 :: Wait exactly 8 seconds
 ping 127.0.0.1 -n 9 > nul
 
-echo   [%date% %time%] [ACTION] Spinning up FaceShield Guard Audit Terminal (Port 5566)...
-start "FaceShield Security Logs [REAL-TIME]" cmd /c "color 0C && title FaceShield Central Guard Audit Terminal [PORT: 5566] && echo [%date% %time%] [INFO] Booting Audit Telemetry Server... && node logs-listener.cjs <nul || pause"
+echo   [%date% %time%] [ACTION] Spinning up Facivestx Guard Audit Terminal (Port 5566)...
+start "Facivestx Security Logs [REAL-TIME]" cmd /c "color 0C && title Facivestx Central Guard Audit Terminal [PORT: 5566] && echo [%date% %time%] [INFO] Booting Audit Telemetry Server... && node logs-listener.cjs <nul || pause"
 
 echo.
 echo   [%date% %time%] [INFO] [STAGE 5/5] Finalizing System Checks...
@@ -159,7 +159,7 @@ ping 127.0.0.1 -n 11 > nul
 
 echo.
 echo   ==================================================================
-echo   [SUCCESS] FACESHIELD ENTERPRISE INFRASTRUCTURE IS ONLINE
+echo   [SUCCESS] FACIVESTX ENTERPRISE INFRASTRUCTURE IS ONLINE
 echo   ==================================================================
 echo.
 echo   [ROUTING ENDPOINTS]
@@ -217,7 +217,7 @@ taskkill /f /im "python.exe" >nul 2>&1
 taskkill /f /im "uvicorn.exe" >nul 2>&1
 
 echo.
-echo   [%date% %time%] [SUCCESS] All FaceShield ports and services terminated.
+echo   [%date% %time%] [SUCCESS] All Facivestx ports and services terminated.
 echo.
 :: Auto-return to menu after 3 seconds
 ping 127.0.0.1 -n 4 > nul

@@ -23,7 +23,7 @@ import { ConfigService } from '@nestjs/config';
     origin: (origin: string, callback: (err: Error | null, allow?: boolean) => void) => {
       const allowedOrigins = process.env.ALLOWED_ORIGINS
         ? process.env.ALLOWED_ORIGINS.split(',')
-        : ['https://face-shield-snowy.vercel.app', 'https://faceshield-edgeai.vercel.app'];
+        : ['https://face-shield-snowy.vercel.app', 'https://facivestx-edgeai.vercel.app'];
       if (!origin || allowedOrigins.includes(origin)) {
         callback(null, true);
       } else {
